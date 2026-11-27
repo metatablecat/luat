@@ -1,6 +1,6 @@
 --!strict
-const Types = require(script.Parent.Types)
-const Base64 = require(script.Parent.Base64)
+const Types = require("@self/../Types")
+const Base64 = require("@self/../Base64")
 
 type Lexer = {
 	buffer: buffer,

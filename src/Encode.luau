@@ -3,8 +3,8 @@
 --!strict
 const MAX_GROWTH_SIZE = 2^30 -- 1GiB
 const INITIAL_SIZE = 1024
-const Base64 = require(script.Parent.Base64)
-const Types = require(script.Parent.Types)
+const Base64 = require("@self/../Base64")
+const Types = require("@self/../Types")
 
 type DynBuffer = {
 	buffer: buffer,

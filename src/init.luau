@@ -1,7 +1,7 @@
-const Types = require(script.Types)
+const Types = require("@self/Types")
 
 export type LuaTNode = Types.LuaTNode
 export type LuaTEntry = Types.LuaTEntry
 
-export const encode = require(script.Encode).luaT_encode
-export const decode = require(script.Decode).luaT_decode
+export const encode = require("@self/Encode").luaT_encode
+export const decode = require("@self/Decode").luaT_decode
