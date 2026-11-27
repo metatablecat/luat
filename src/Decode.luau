@@ -478,11 +478,15 @@ function decodeValue(lexer: Lexer): Types.LuaTEntry
 	end
 end
 
-export function luaT_decode(data: buffer): Types.LuaTEntry
+export function luaT_decode(data: buffer | string): Types.LuaTEntry
+	if type(data) == "string" then
+		data = buffer.fromstring(data)
+	end
+
 	const lexer = {
-		buffer = data,
+		buffer = data::buffer,
 		offset = 0,
-		size = buffer.len(data)
+		size = buffer.len(data::buffer)
 	}
 
 	const value = decodeValue(lexer)
